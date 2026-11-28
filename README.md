@@ -91,6 +91,30 @@ The Random Forest and Decision Tree algorithms are implemented in pure PHP.
 
 ![Import Data](ss/ss3.png)
 
+**Random Forest Analysis**
+
+![Import Data](ss/ss4.png)
+
+**Decision Tree Analysis**
+
+![Import Data](ss/ss5.png)
+
+**Model Evaluation**
+
+![Import Data](ss/ss6.png)
+
+**Improvement Priorities**
+
+![Import Data](ss/ss7.png)
+
+**Report Details**
+
+![Import Data](ss/ss8.png)
+
+**Print Report**
+
+![Import Data](ss/ss9.png)
+
 
 ## Planned Improvements
 
