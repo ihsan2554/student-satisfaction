@@ -125,7 +125,5 @@ The Random Forest and Decision Tree algorithms are implemented in pure PHP.
 
 ## Credits
 
-- **Base project:** [mrezadit](https://github.com/mrezadit)
-- **Framework:** [CodeIgniter 3](https://codeigniter.com), MIT License (see `license.txt`)
 - **Final project, analysis, and system development:** Ihsan Maulana, Universitas Pakuan
-- **Supervisors:** Asep Saepulrohman, S.Si., M.Si. and Kotim Subandi, S.Kom., M.T.
+- **Framework:** [CodeIgniter 3](https://codeigniter.com), MIT License (see `license.txt`)
