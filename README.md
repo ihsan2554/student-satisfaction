@@ -2,7 +2,7 @@
 
 A web-based system that monitors **student satisfaction with campus facilities** and determines **repair priorities** using the **Random Forest** algorithm, with **Decision Tree** as a comparison model.
 
-This is the final project (skripsi) of **Ihsan Maulana**, Program Studi Ilmu Komputer, FMIPA, Universitas Pakuan (2026), titled *Implementasi Algoritma Random Forest pada Sistem Monitoring Kepuasan Mahasiswa terhadap Fasilitas Kampus Berbasis Web*. The web application is built on a CodeIgniter 3 base derived from the open-source project by [mrezadit](https://github.com/mrezadit).
+This is the undergraduate thesis of **Ihsan Maulana**, Computer Science Study Program, Faculty of Mathematics and Natural Sciences (FMIPA), Pakuan University (2026), titled *Implementation of the Random Forest Algorithm in a Web-Based Student Satisfaction Monitoring System for Campus Facilities*. The web application is built on a CodeIgniter 3 base derived from an open-source project.
 
 
 ## Research Summary
